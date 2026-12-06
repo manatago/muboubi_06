@@ -1,0 +1,90 @@
+{
+  "format": "gousei-project",
+  "version": 1,
+  "name": "gousei-project",
+  "createdAt": "2026-12-06T14:01:43.074Z",
+  "items": [
+    {
+      "id": "cmxbwuefr001hxfnim",
+      "kind": "person",
+      "name": "a girl,  _ s-971597122",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-06T14:02:01.239Z",
+      "updatedAt": "2026-12-06T14:05:17.419Z",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          255,
+          255,
+          255
+        ],
+        "params": {
+          "thr": 235,
+          "ring": 255,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "bmxbx09ld002y6f5f6",
+      "kind": "background",
+      "name": "changing room , background-view only, in a house, monochrome manga style, wooden s-2567942515",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-06T14:06:34.897Z",
+      "updatedAt": "2026-12-06T14:09:40.377Z",
+      "adjust": {
+        "gray": false,
+        "brightness": 64,
+        "contrast": 0,
+        "saturation": 48,
+        "blur": 0,
+        "flip": false
+      }
+    },
+    {
+      "id": "tmxbx0vcs00by6jpfm",
+      "kind": "backtone",
+      "name": "丸い点描",
+      "width": 0,
+      "height": 0,
+      "createdAt": "2026-12-06T14:07:03.100Z",
+      "updatedAt": "2026-12-06T14:07:22.458Z",
+      "tone": {
+        "effects": [
+          {
+            "id": "fxmxbx0vcs00a1lf1id",
+            "seed": 0,
+            "type": "dots",
+            "count": 20,
+            "size": 0.35,
+            "density": 1,
+            "opacity": 0.85,
+            "color": "light-gray"
+          }
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "smxbx1ggd00cpio9im",
+      "name": "シーン",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-06T14:07:30.444Z",
+      "updatedAt": "2026-12-06T14:09:47.942Z",
+      "refs": [
+        "bmxbx09ld002y6f5f6",
+        "tmxbx0vcs00by6jpfm",
+        "cmxbwuefr001hxfnim"
+      ]
+    }
+  ]
+}
