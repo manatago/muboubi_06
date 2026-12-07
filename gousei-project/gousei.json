@@ -191,6 +191,77 @@
         }
       },
       "monochrome": true
+    },
+    {
+      "id": "cmxdfdxzc00aqk7504",
+      "kind": "person",
+      "name": "imgcreate_00883__3",
+      "width": 832,
+      "height": 1216,
+      "createdAt": "2026-12-07T15:28:52.295Z",
+      "updatedAt": "2026-12-07T15:30:17.126Z",
+      "character": "iino",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          254,
+          254,
+          254
+        ],
+        "params": {
+          "thr": 234.11399841308594,
+          "ring": 254.11399841308594,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "tmxdfg9jg00chu5dsg",
+      "kind": "backtone",
+      "name": "雨",
+      "width": 0,
+      "height": 0,
+      "createdAt": "2026-12-07T15:30:40.588Z",
+      "updatedAt": "2026-12-07T15:30:40.588Z",
+      "tone": {
+        "effects": [
+          {
+            "id": "fxmxdfg9jg00bis0xgs",
+            "seed": 0,
+            "type": "rain",
+            "density": 100,
+            "opacity": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "tmxdfgeai00dzx76aq",
+      "kind": "backtone",
+      "name": "網点",
+      "width": 0,
+      "height": 0,
+      "createdAt": "2026-12-07T15:30:46.746Z",
+      "updatedAt": "2026-12-07T15:31:19.285Z",
+      "tone": {
+        "pattern": {
+          "path": "builtin://st-dot-3",
+          "opacity": 1,
+          "scale": 2.1,
+          "rotation": 145,
+          "blur": 2.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fadeDirections": [],
+          "fadeStrength": 0.4
+        },
+        "effects": []
+      }
     }
   ],
   "scenes": [
@@ -220,9 +291,24 @@
         "cmxdbqyqv00fvdctf9",
         "cmxdbgu3a00estea8m"
       ]
+    },
+    {
+      "id": "smxdfh5w600e1xh0ft",
+      "name": "シーン 3",
+      "width": 1536,
+      "height": 640,
+      "createdAt": "2026-12-07T15:31:22.518Z",
+      "updatedAt": "2026-12-07T15:33:22.986Z",
+      "refs": [
+        "bmxdbux3u00gfkbe9a",
+        "tmxdfgeai00dzx76aq",
+        "cmxdcvffg009ppzzde",
+        "cmxdfdxzc00aqk7504"
+      ]
     }
   ],
   "characters": [
-    "ore"
+    "ore",
+    "iino"
   ]
 }
