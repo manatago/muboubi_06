@@ -262,6 +262,79 @@
         },
         "effects": []
       }
+    },
+    {
+      "id": "cmxep5c610013qzaj0",
+      "kind": "person",
+      "name": "imgcreate_00873__4",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-08T12:49:53.111Z",
+      "updatedAt": "2026-12-08T12:51:16.920Z",
+      "character": "iino",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          253,
+          253,
+          253
+        ],
+        "params": {
+          "thr": 233,
+          "ring": 253,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "cmxep90hi002xewjn2",
+      "kind": "person",
+      "name": "imgcreate_00875__5",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-08T12:52:44.598Z",
+      "updatedAt": "2026-12-08T12:52:44.598Z",
+      "character": "ore",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          244,
+          244,
+          243
+        ],
+        "params": {
+          "thr": 223.88600158691406,
+          "ring": 243.88600158691406,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "bmxepbrzc003ytrfa7",
+      "kind": "background",
+      "name": "imgcreate_00879__3",
+      "width": 1536,
+      "height": 640,
+      "createdAt": "2026-12-08T12:54:53.544Z",
+      "updatedAt": "2026-12-08T12:55:20.516Z",
+      "adjust": {
+        "gray": false,
+        "brightness": 30,
+        "contrast": -35,
+        "saturation": 0,
+        "blur": 4,
+        "flip": false
+      }
     }
   ],
   "scenes": [
@@ -304,6 +377,19 @@
         "tmxdfgeai00dzx76aq",
         "cmxdcvffg009ppzzde",
         "cmxdfdxzc00aqk7504"
+      ]
+    },
+    {
+      "id": "smxepcgfe004yd7x2k",
+      "name": "シーン 4",
+      "width": 3072,
+      "height": 1280,
+      "createdAt": "2026-12-08T12:55:25.226Z",
+      "updatedAt": "2026-12-08T12:57:32.364Z",
+      "refs": [
+        "bmxepbrzc003ytrfa7",
+        "cmxep5c610013qzaj0",
+        "cmxep90hi002xewjn2"
       ]
     }
   ],
