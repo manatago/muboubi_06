@@ -55,7 +55,7 @@
       "width": 0,
       "height": 0,
       "createdAt": "2026-12-06T14:07:03.100Z",
-      "updatedAt": "2026-12-06T14:07:22.458Z",
+      "updatedAt": "2026-12-09T14:19:09.647Z",
       "tone": {
         "effects": [
           {
@@ -63,7 +63,7 @@
             "seed": 0,
             "type": "dots",
             "count": 20,
-            "size": 0.35,
+            "size": 0.7,
             "density": 1,
             "opacity": 0.85,
             "color": "light-gray"
@@ -335,6 +335,146 @@
         "blur": 4,
         "flip": false
       }
+    },
+    {
+      "id": "cmxfyhc150011uloog",
+      "kind": "person",
+      "name": "imgcreate_01254_",
+      "width": 1024,
+      "height": 1024,
+      "createdAt": "2026-12-09T09:58:55.526Z",
+      "updatedAt": "2026-12-09T10:00:44.816Z",
+      "character": "iino",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          247,
+          247,
+          246
+        ],
+        "params": {
+          "thr": 226.88600158691406,
+          "ring": 246.88600158691406,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 7,
+          "whitePocketPixels": 10326
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "cmxfymish0029xe5am",
+      "kind": "person",
+      "name": "imgcreate_01252_",
+      "width": 832,
+      "height": 1216,
+      "createdAt": "2026-12-09T10:02:57.569Z",
+      "updatedAt": "2026-12-09T10:02:57.569Z",
+      "character": "ore",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          253,
+          253,
+          253
+        ],
+        "params": {
+          "thr": 232.7010040283203,
+          "ring": 252.7010040283203,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 6,
+          "whitePocketPixels": 5307
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "tmxfyngww00csp172e",
+      "kind": "backtone",
+      "name": "スピード線",
+      "width": 0,
+      "height": 0,
+      "createdAt": "2026-12-09T10:03:41.792Z",
+      "updatedAt": "2026-12-09T10:03:50.454Z",
+      "tone": {
+        "effects": [
+          {
+            "id": "fxmxfyngwv00ba04eox",
+            "seed": 0,
+            "type": "speed",
+            "density": 358,
+            "opacity": 0.1,
+            "direction": "horizontal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cmxfzeig800fa5bune",
+      "kind": "person",
+      "name": "imgcreate_01250__2",
+      "width": 768,
+      "height": 1344,
+      "createdAt": "2026-12-09T10:24:43.494Z",
+      "updatedAt": "2026-12-09T10:26:21.674Z",
+      "character": "iino",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          255,
+          255,
+          255
+        ],
+        "params": {
+          "thr": 234.88600158691406,
+          "ring": 254.88600158691406,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 4,
+          "whitePocketPixels": 5828
+        }
+      },
+      "monochrome": true
+    },
+    {
+      "id": "cmxg7p93x00izvss0d",
+      "kind": "person",
+      "name": "monochrome manga style, white background, a boy, light brown hair, no eyes, hair s-2683642196",
+      "width": 1216,
+      "height": 832,
+      "createdAt": "2026-12-09T14:17:01.532Z",
+      "updatedAt": "2026-12-09T14:18:41.907Z",
+      "cut": {
+        "method": "linefill",
+        "key": [
+          226,
+          225,
+          223
+        ],
+        "params": {
+          "thr": 204.7830047607422,
+          "ring": 224.7830047607422,
+          "pockets": 0,
+          "pocketPixels": 0,
+          "pocketTol": 6,
+          "whitePockets": 0,
+          "whitePocketPixels": 0
+        }
+      },
+      "monochrome": false,
+      "adjust": {
+        "gray": true,
+        "brightness": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "blur": 0,
+        "flip": false
+      }
     }
   ],
   "scenes": [
@@ -344,7 +484,7 @@
       "width": 640,
       "height": 1536,
       "createdAt": "2026-12-06T14:07:30.444Z",
-      "updatedAt": "2026-12-06T14:09:47.942Z",
+      "updatedAt": "2026-12-09T14:19:09.909Z",
       "refs": [
         "bmxbx09ld002y6f5f6",
         "tmxbx0vcs00by6jpfm",
@@ -390,6 +530,46 @@
         "bmxepbrzc003ytrfa7",
         "cmxep5c610013qzaj0",
         "cmxep90hi002xewjn2"
+      ]
+    },
+    {
+      "id": "smxfymwl6003jybdhz",
+      "name": "シーン 5",
+      "width": 1536,
+      "height": 640,
+      "createdAt": "2026-12-09T10:03:15.450Z",
+      "updatedAt": "2026-12-09T14:19:10.142Z",
+      "refs": [
+        "bmxdbux3u00gfkbe9a",
+        "tmxbx0vcs00by6jpfm",
+        "cmxfyhc150011uloog",
+        "cmxfymish0029xe5am"
+      ]
+    },
+    {
+      "id": "smxfzgprp00grrnylx",
+      "name": "シーン 6",
+      "width": 640,
+      "height": 1536,
+      "createdAt": "2026-12-09T10:26:26.292Z",
+      "updatedAt": "2026-12-09T14:19:10.309Z",
+      "refs": [
+        "bmxbx09ld002y6f5f6",
+        "tmxbx0vcs00by6jpfm",
+        "cmxfzeig800fa5bune"
+      ]
+    },
+    {
+      "id": "smxg7pni700jbsmz4g",
+      "name": "シーン 7",
+      "width": 3072,
+      "height": 1280,
+      "createdAt": "2026-12-09T14:17:20.191Z",
+      "updatedAt": "2026-12-09T14:20:06.242Z",
+      "refs": [
+        "bmxdbux3u00gfkbe9a",
+        "tmxbx0vcs00by6jpfm",
+        "cmxg7p93x00izvss0d"
       ]
     }
   ],
